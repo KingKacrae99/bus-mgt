@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Inventory & Billing | Business Mgt</title>
+    <link rel="icon" href="/assets/images/biliniv-favicon.png">
+    <meta name="author" content="King Emmanuel Aguomba">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/medium.css">
+    <link rel="stylesheet" href="styles/large.css">
+    
+    <meta property="og:title" content="Inventory & Billing">
+    <meta property="og:description" content="A Inventory and Billing software for the purpose of Business management">
+    <meta property="og:image" content="https://kingkacrae99.github.io/wdd231/chamber/images/chamber-of-commerce-emblem.jpg">
+    <meta property="og:url" content="https://kingkacrae99.github.io/wdd231/chamber/directory.html">
+    <meta property="og:locale" content="en_US">
+    <script type="module" src="/scripts/home.mjs"></script>
+    <script type="module" src="/scripts/main.mjs" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <div class="first-preloader">
+        <div id="spinner"></div>
+    </div>
+    <div class="main-content">
+        <header class="home-header">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="/assets/images/logo-remove-bg.png" alt="Biliniv logo">
+                </div>
+                <div class="nav-menu ">
+                    <img src="/assets/icons/menu.svg" width="70" height="70">
+                </div>
+                <div class="navbar">
+                    <nav class="mt-5 justify-content-center">
+                    </nav>
+                    <div class="login mt-3">
+                        <div id="user-info">
+                        </div>
+                        <ul class="user-auth">
+                            <li><a href="login.html" class="nav-link text-danger mb-5">Logout</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <main class="home-main">
+            <dialog id="nav-details">
+                <button id="closeModal">X</button>
+                <ul class="d-flex flex-column ">
+                    <li><a href="index.html" class="nav-link">Dashboard</a></li>
+                    <li><a href="products.html" class="nav-link ">Products</a></li>
+                    <li><a href="orders.html" class="nav-link">Orders</a></li>
+                    <li><a href="inventory.html" class="nav-link">Inventory</a></li>
+                    <li><a href="suppliers.html" class="nav-link">Suppliers</a></li>
+                    <li><a href="login.html" class="nav-link text-danger">Logout</a></li>
+                </ul>
+            </dialog>
+            <div class="hero">
+                <picture>
+                    <source srcset="/assets/images/hero.webp" media="(min-width:768px)">
+                    <source srcset="/assets/images/medium-hero.webp" media="(min-width:576px)">
+                    <img src="/assets/images/small-hero.webp" loading="lazy" alt="hero image">
+                </picture>
+                <div class="cta">
+                    <h1 class="text-4x1  fs-3 font-bold">
+                        Manage Your Inventory and Billing effortlessly.
+                    </h1>
+                    <p> A modern web platform for Managing products,orders,and suppliers.</p>
+                    <a href="login.html" class="ctn-btn ">Login to Dashboard</a>
+                </div>
+                <div class="overlay">
+                </div>
+
+            </div>
+            <section id="features">
+                <h2 class="text-center mb-5">Features</h2>
+                <div class="row gap-1 justify-content-center">
+                    <figure class="col-lg-3 col-md-6 col-sm-12 text-center">
+                        <div class="bg-white p-4 rounded-x1 shadow d-flex justify-content-center align-items-center">
+                            <i class="bi bi-box-seam text-3x1"></i>
+                        </div>
+                        <figcaption>
+                            <h3 class="mt-2 font-semibold">Product Management</h3>
+                            <p>Add and manage products seamlessly.</p>
+                        </figcaption>
+                    </figure>
+                    <figure class="col-lg-3 col-md-6 col-sm-12 text-center">
+                        <div class="bg-white p-4 rounded-x1 shadow d-flex justify-content-center align-items-center">
+                            <i class="bi bi-receipt text-6x1"></i>
+                        </div>
+                        <figcaption>
+                            <h3 class="mt-2 font-semibold text-center ">Order Tracking</h3>
+                            <p>Monitor and fulfill orders effortlessly..</p>
+                        </figcaption>
+                    </figure>
+                    <figure class="col-lg-3 col-md-6 col-sm-12 text-center">
+                        <div class="bg-white p-4 rounded-x1 shadow d-flex justify-content-center align-items-center">
+                            <i class="bi bi-bar-chart text-3x1"></i>
+                        </div>
+                        <figcaption>
+                            <h3 class="mt-2 font-semibold">Inventory Auditing</h3>
+                            <p>Track store movement with full audit logs</p>
+                        </figcaption>
+                    </figure>
+                </div>
+            </section>
+            <section id="about" class="text-center mx-5 p-2">
+                <h2 class="mb-5">Benefits</h2>
+                <P>Managing Business has not been easy, having a <span class="text-secondary">business management software</span> makes it easy. 
+                   This <span class="text-danger">software</span> is build to make <span class="text-primary">business management</span> easy,
+                   <span class="text-secondary">reduce manual tracking</span>,<span class="text-dark"> manual stocking keeping,</span> 
+                   <span class="text-danger">It automates stock updates</span>, <span class="text-primary">Generate reports easily</span>, 
+                   provides notification when product requires<span class="text-success"> restock</span> and is about to expire, with 
+                   <span class="text-primary">data visualization</span> on stock and <span class="text-secondary">product sale</span>.
+               </P>
+            </section>
+            <section class="login-link shadow ">
+                <h2 class="text-center my-4">Already a Staff?</h2>
+                <div class="d-flex flex-row justify-content-center align-items-center gap-1 my-2">
+                    <a href="" class="btn bg-danger text-center text-white w-40 h-20">Staff</a>
+                    <a href="" class="btn bg-primary text-center text-white w-40 h-20"> Admin</a>
+                    <a href="" class=" btn bg-secondary text-center text-white w-40 h-20"> Manager</a>
+                </div>
+            </section>
+        </main>
+        <footer>
+        </footer>
+    </div>
+</body>
+</html>

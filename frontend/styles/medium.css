@@ -1,0 +1,68 @@
+@media screen and (min-width:576px) {
+
+    #nav-details {
+            display: none;
+    }
+
+    .hero img {
+        height: 600px;
+    }
+    
+    .hero .overlay {
+        width: 100%;
+        min-height: 600px;
+    }
+    
+    .hero {
+        max-height: 600px;
+    }
+    .hero .cta {
+        left: 7%;
+        padding: 1rem;
+        border-radius: 5px;
+    }
+        
+    /**********************************************
+            Dashboard Style
+    **********************************************/
+    header .text-logo {
+        padding: 0.5rem;
+    }
+
+    header .text-logo h1 {
+        font-size: 1.2rem;
+    }
+    header .entity {
+        grid-template-areas: "a b c d";
+    }
+    .entity #search-bar {
+        display: none;
+        grid-area: d;
+        margin-top: 0.5rem;
+
+    }
+    .entity .nav-menu{
+        grid-area: c;
+    }
+
+    .entity .notification{
+        grid-area: b;
+    }
+
+    .entity .user-avatar{
+        grid-area: a;
+    }
+
+    .side-nav-col {
+        display: flex;
+    }
+    .order-box,
+    .product-box {
+        text-align: left;
+    }
+    .lg-box {
+        display: flex;
+        flex-direction: column;
+    }
+
+}
